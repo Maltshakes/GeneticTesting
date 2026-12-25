@@ -58,6 +58,32 @@ public class TurtleGeneFormat extends GeneFormatting{
         "Max" // 32
     );
 
+    private static final List<String> TURTLE_MINI_SCALE = List.of(
+        "Min",
+        "Near Min",
+        "Very Low",
+        "Low",
+        "Medium",
+        "High",
+        "Very High",
+        "Near Max",
+        "Max"
+    );
+
+    private static final List<String> TURTLE_SIZE_SCALE = List.of(
+        "Min",
+        "Near Min",
+        "Super Low",
+        "Very Low",
+        "Low",
+        "Medium",
+        "High",
+        "Very High",
+        "Super High",
+        "Near Max",
+        "Max"
+    );
+
     // Maps the genes of a turtle
     public TurtleGeneFormat() {
         setBookColour(0x61951E); // Green
