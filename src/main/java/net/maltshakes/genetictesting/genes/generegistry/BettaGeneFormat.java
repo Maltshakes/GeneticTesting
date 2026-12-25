@@ -218,7 +218,7 @@ public class BettaGeneFormat extends GeneFormatting {
             IntStream.rangeClosed(110, 113).toArray(), // [110,113] -bloodred marble
             IntStream.rangeClosed(114, 119).toArray()  // [114,119] +bloodred marble
         );
-        addPolyRangeMapping("Bloodred Marble Quality", BETTA_MARBLE_QUALITY_SCALE, 120, 123, 5); // [120-123] Bloodred marble quality scale  
+        addPolyRangeMapping("Bloodred Marble Quality", BETTA_MARBLE_QUALITY_SCALE, 120, 123, 5); // [120-123] Bloodred marble quality scale
         // Black Marble Layer
         addPolyScaleMapping("Black Marble Size", BETTA_MARBLE_SIZE_SCALE, 
             IntStream.rangeClosed(96, 99).toArray(), // [96,99] -black marble

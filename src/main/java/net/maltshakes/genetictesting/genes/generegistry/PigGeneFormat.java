@@ -139,8 +139,8 @@ public class PigGeneFormat extends GeneFormatting {
         addPairMapping("KITLG", "P", GeneType.BINARY, 32); // [64,65] - Oops All Spots
         addPairMapping("Wideband", "w", GeneType.BINARY, 82); // [164,165] - Wideband
         addPolyScaleMapping("Rufousing", PIG_RUFOUS_SCALE, 
-         IntStream.rangeClosed(120, 133).toArray(), // [120-133] -red
-         IntStream.rangeClosed(134, 147).toArray() // [134-147] +red
+            IntStream.rangeClosed(120, 133).toArray(), // [120-133] -red
+            IntStream.rangeClosed(134, 147).toArray() // [134-147] +red
         );
         addPolyRangeMapping("Darkness", PIG_DARKNESS_SCALE, 150, 157); // [150-157] Darkness
         addPolyRangeMapping("Desaturation", PIG_DESAT_SCALE, 192, 201); // [192-201] Desaturation
