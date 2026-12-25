@@ -6,8 +6,8 @@ import java.util.List;
  * Defines the metadata and formatting rules for a specific gene.
  *
  * <p>This class acts as a template for how genetic data should be interpreted and displayed in the
- * book. It includes a label, a list of possible string mappings for values, and a
- * type that dictates the formatting logic applied.
+ * book. It includes a label, a list of possible string mappings for values, and a type that
+ * dictates the formatting logic applied.
  */
 public class GeneDefinition {
     private final String label;
@@ -47,7 +47,8 @@ public class GeneDefinition {
 
     public enum GeneType {
         BINARY, // means there are two choices, with wildtype ("+") first, then the gene
-        BINARY_INVERTED, // means there are two choices, where the gene will be first, then the wildtype
+        BINARY_INVERTED, // means there are two choices, where the gene will be first, then the
+        // wildtype
         POLYMORPHIC, // gene has multiple choices
         SCALE, // refers to math calculation
         COLOUR, // relates to a colour and transforms HSB to RGB
